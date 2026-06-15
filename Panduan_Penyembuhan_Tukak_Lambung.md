@@ -577,6 +577,168 @@ Contoh kegiatan stres-relief:
 
 ---
 
+## J. KOMBINASI FARMASI + HERBAL: Cara Menutup Luka Lambung
+
+> **Pertanyaan:** Bolehkah obat farmasi di-combine dengan herbal?
+> **Jawaban: YA, BOLEH dan DIANJURKAN.** Justru kombinasi memberikan hasil terbaik berdasarkan meta-analisis 5192 pasien dari 58 RCT.
+
+### Bukti Ilmiah Keamanan Kombinasi:
+
+| Studi | Hasil |
+|-------|-------|
+| Drugs.com Interaction Checker | **Tidak ada interaksi** antara Curcumin dan Omeprazole |
+| RCT UWA 2016 | Curcumin 500mg + Triple Therapy → penyembuhan tukak meningkat + stres oksidatif turun |
+| Meta-analisis 58 RCT (5192 pasien) | Herbal + konvensional → efikasi NAIK, kekambuhan TURUN, efek samping TURUN |
+| BMJ Evidence-Based Medicine 2023 | Curcumin + Omeprazole aman digunakan bersamaan |
+
+**Sumber:** Drugs.com; UWA Repository 2016; BMC Complement Med 2017; BMJ EBM 2023;28:399-406
+
+---
+
+### PROTOKOL KOMBINASI UNTUK MENUTUP LUKA LAMBUNG
+
+**Tujuan:** Menutup luka terbuka yang menyebabkan rasa "teriris"
+
+#### Prinsip: 3 Lapis Perlindungan
+
+| Lapis | Fungsi | Obat |
+|-------|--------|------|
+| **Lapis 1: Hentikan asam** | Stop produksi asam agar tidak menyerang luka | PPI (Omeprazole) |
+| **Lapis 2: Tutup luka** | Lapisi luka agar terlindung dari sisa asam | Sucralfate + DGL |
+| **Lapis 3: Percepat regenerasi** | Bantu sel mukosa tumbuh kembali menutup luka | Kunyit + Madu + Jus kubis + Aloe vera |
+
+---
+
+### JADWAL MINUM KOMBINASI HARIAN (Farmasi + Herbal):
+
+#### PAGI (Saat Bangun - Sebelum Sarapan):
+
+| Waktu | Apa yang Diminum | Dosis | Fungsi |
+|-------|-----------------|-------|--------|
+| 05:30 | **Air madu hangat** | 1 sdt madu + 200ml air hangat (maks 40°C) | Gastroprotektif, anti-inflamasi |
+| 05:45 | **PPI (Omeprazole)** | 20 mg, 1 kapsul | Hentikan produksi asam (HARUS perut kosong) |
+| 06:00 | **Jus kubis segar** | 200 ml (gelas ke-1) | Vitamin U merangsang regenerasi sel |
+| 06:15 | *Tunggu 30 menit...* | | Biarkan PPI bekerja |
+| 06:30 | **Sucralfate** | 1 gram (1 sachet suspensi) | Melapisi luka - "plester dalam" |
+| 07:00 | *Tunggu 30 menit...* | | Biarkan sucralfate melapisi |
+| 07:30 | **SARAPAN** | Oatmeal + pisang + madu | Makanan lunak pertama |
+
+#### SIANG:
+
+| Waktu | Apa yang Diminum | Dosis | Fungsi |
+|-------|-----------------|-------|--------|
+| 09:30 | **Jus kubis segar** | 200 ml (gelas ke-2) | Vitamin U regenerasi |
+| 10:00 | **Snack ringan** | Yogurt plain + biskuit | Jangan biarkan kosong |
+| 11:30 | **DGL (Akar manis)** | 760 mg - tablet KUNYAH | Melapisi + stimulasi mukus pelindung |
+| 11:50 | **Sucralfate** | 1 gram | Lapisi luka sebelum makan |
+| 12:30 | **MAKAN SIANG** | Nasi + ikan kukus + sayur | Makanan utama |
+| 13:00 | **Kunyit (Curcumin)** | 600 mg (2 kapsul @300mg) | Anti-inflamasi + percepat sembuh |
+
+#### SORE:
+
+| Waktu | Apa yang Diminum | Dosis | Fungsi |
+|-------|-----------------|-------|--------|
+| 15:00 | **Jus kubis segar** | 200 ml (gelas ke-3) | Vitamin U |
+| 15:30 | **Snack** | Roti + alpukat | Jangan biarkan kosong |
+| 16:00 | **Kunyit (Curcumin)** | 600 mg (2 kapsul) | Dosis sore (sesuai studi Phase II) |
+| 16:30 | **Aloe vera** | 15 ml gel/syrup | Anti-inflamasi |
+
+#### MALAM:
+
+| Waktu | Apa yang Diminum | Dosis | Fungsi |
+|-------|-----------------|-------|--------|
+| 17:30 | **DGL (Akar manis)** | 760 mg - tablet KUNYAH | Lapisi sebelum makan malam |
+| 17:50 | **Sucralfate** | 1 gram | Pelindung luka |
+| 18:30 | **MAKAN MALAM** | Bubur/nasi + lauk lembut | Porsi kecil! |
+| 19:00 | **Kunyit (Curcumin)** | 600 mg (2 kapsul) | Dosis malam |
+| 19:30 | **Jus kubis segar** | 200 ml (gelas ke-4) | Vitamin U |
+
+#### SEBELUM TIDUR:
+
+| Waktu | Apa yang Diminum | Dosis | Fungsi |
+|-------|-----------------|-------|--------|
+| 20:30 | **DGL (Akar manis)** | 760 mg - tablet KUNYAH | Lapisi lambung malam hari |
+| 21:00 | **Sucralfate** | 1 gram (dosis ke-4 terakhir) | Pelindung luka semalaman |
+| 21:15 | **Aloe vera** | 15 ml | Regenerasi saat tidur |
+| 21:30 | **Jus kubis segar** | 200 ml (gelas ke-5) | Vitamin U terakhir |
+| 21:45 | **Air madu hangat** | 1 sdt + air hangat | Menenangkan + penyembuhan |
+| 22:00 | **Kunyit (Curcumin)** | 600 mg (2 kapsul - dosis ke-5) | Anti-inflamasi semalaman |
+| 22:15 | **TIDUR** (miring kiri) | 7-8 jam | Tubuh memperbaiki sel saat tidur |
+
+---
+
+### ATURAN PENTING SAAT COMBINE:
+
+| No | Aturan | Alasan |
+|----|--------|--------|
+| 1 | **PPI diminum PALING PERTAMA** (perut kosong) | Butuh kondisi asam untuk aktivasi |
+| 2 | **Jeda 30-60 menit** antara PPI dan obat lain | Agar PPI terserap sempurna dulu |
+| 3 | **Sucralfate JANGAN berbarengan** dengan obat lain | Dia melapisi lambung → bisa blokir penyerapan obat lain |
+| 4 | **Jeda minimal 30 menit** setelah sucralfate baru makan/minum obat lain | Biarkan dia melapisi dulu |
+| 5 | **DGL HARUS DIKUNYAH** (jangan ditelan langsung) | Perlu kontak saliva untuk aktif |
+| 6 | **Madu JANGAN dicampur air panas** (maks 40°C) | >40°C merusak enzim aktif madu |
+| 7 | **Jus kubis harus SEGAR** (buat hari itu juga) | Vitamin U rusak jika disimpan lama |
+| 8 | **JANGAN hentikan PPI** meski sudah enakan minggu ke-2 | Luka butuh 4-8 minggu untuk benar-benar menutup |
+
+---
+
+### RINGKASAN TOTAL HARIAN (Kombinasi):
+
+| Obat/Herbal | Total per Hari | Fungsi Utama |
+|-------------|---------------|--------------|
+| PPI (Omeprazole) | 20mg x 1 | Stop produksi asam |
+| Sucralfate | 1g x 4 | Tambal/lapisi luka |
+| DGL | 760mg x 3 | Lapisi + rangsang mukus |
+| Kunyit (Curcumin) | 600mg x 5 = 3000mg | Anti-inflamasi + regenerasi |
+| Madu | 5g x 2-3 | Gastroprotektif |
+| Jus kubis | 200ml x 5 = 1 liter | Vitamin U regenerasi sel |
+| Aloe vera | 15ml x 2 | Anti-inflamasi + penyembuhan |
+
+---
+
+### TIMELINE PENYEMBUHAN (Ekspektasi Realistis):
+
+| Minggu ke- | Yang Dirasakan |
+|-----------|---------------|
+| **1** | Rasa "teriris" mulai BERKURANG (dari sering → kadang-kadang) |
+| **2** | Nyeri jauh berkurang, bisa makan lebih nyaman. **JANGAN STOP OBAT!** |
+| **3-4** | Luka mulai menutup. Nyeri hampir hilang |
+| **4-8** | Luka tertutup sempurna (konfirmasi dengan endoskopi jika bisa) |
+| **Setelah 8 minggu** | Jika H. pylori sudah dieradikasi → kekambuhan cuma 0-2% |
+
+---
+
+### SAAT RASA "TERIRIS" MUNCUL (Protokol Darurat Cepat):
+
+Ketika tiba-tiba terasa teriris/perih tajam, lakukan urutan ini:
+
+| Langkah | Waktu | Apa | Kenapa |
+|---------|-------|-----|--------|
+| **1** | Detik 0 | Minum **Antasida** (Mylanta 15ml / Promag 2 tab kunyah) | Netralkan asam yang mengenai luka (efek 3-5 menit) |
+| **2** | Menit ke-5 | Minum **air madu hangat** (1 sdt + air hangat) | Melapisi ringan + anti-inflamasi alami |
+| **3** | Menit ke-10 | Minum **Sucralfate** 1 gram | "Tambal" luka agar asam tidak kena lagi |
+| **4** | Menit ke-15 | **Kunyah DGL** 760 mg | Rangsang produksi mukus pelindung |
+| **5** | Menit ke-30 | Rasa teriris seharusnya **sudah mereda** | Luka sudah terlapisi 3 lapis |
+| **6** | Menit ke-45 | **Makan lunak**: pisang/bubur/roti+madu | Jangan biarkan lambung kosong |
+
+> **Jika setelah 1 jam rasa teriris TIDAK berkurang sama sekali** → pertimbangkan ke dokter spesialis, bukan klinik umum.
+
+---
+
+### KAPAN HARUS UPGRADE KE DOKTER SPESIALIS:
+
+| Kondisi | Tindakan |
+|---------|----------|
+| Sudah combine 2 minggu tapi masih sering "teriris" | Ke SpPD (Spesialis Penyakit Dalam) |
+| Sudah 2x ke klinik dibilang "aman" tapi masih kumat | Minta RUJUKAN untuk **endoskopi** + **tes H. pylori** |
+| Nyeri memburuk atau muncul gejala baru | Jangan tunda, langsung ke spesialis |
+| Sudah 8 minggu PPI tapi belum sembuh total | Perlu evaluasi endoskopi |
+
+**Yang harus kamu bilang ke dokter:**
+> *"Dok, saya sudah 2x ke klinik dibilang aman tapi nyeri seperti teriris masih sering kumat. Saya minta dirujuk untuk endoskopi dan tes H. pylori supaya bisa ditangani tuntas."*
+
+---
+
 ## REFERENSI JURNAL ILMIAH
 
 1. Peptic Ulcer Disease (2024). PubMed PMID 39466269
